@@ -62,7 +62,7 @@
     "jose": "^6.0.11"
   },
   "devDependencies": {
-    "semver": "7.7.2",
+    "semver": "7.8.6",
     "builder-util-runtime": "9.3.1",
     "@common/electron-build": "workspace:*",
     "@computer-use/mac-screen-capture-permissions": "^1.0.2",
